@@ -1,0 +1,19 @@
+(gnats
+  (standards-version 1.1
+   version VERSION
+   author-version AUTHOR_VERSION
+   date DATE
+   build-date BUILD_DATE
+   maintainer MAINTAINER
+   distribution xemacs
+   priority high
+   category CATEGORY
+   dump nil
+   description "XEmacs bug reports."
+   filename FILENAME
+   md5sum MD5SUM
+   size SIZE
+   provides (gnats gnats-admin send-pr)
+   requires (REQUIRES)
+   type regular
+))
